@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #3b82f6, #4f46e5);
+  color: white;
+  padding: 24px 0;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  flex: 1;
+}
+
+/* BLOG POST CARD */
+.post-wrapper {
+  background-color: white;
+  margin-bottom: 30px;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.blog-post h2 {
+  font-size: 2.2rem;
+  margin-bottom: 18px;
+}
+
+.post-content {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.blog-post p {
+  margin-bottom: 10px;
+}
+
+/* COMMENTS */
+.comments-section {
+  margin-top: 35px;
+}
+
+.comments-section h3 {
+  font-size: 1.9rem;
+  margin-bottom: 18px;
+}
+
+.comments-section textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  resize: vertical;
+  margin-bottom: 16px;
+}
+
+.button-row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.submit-btn,
+.like-btn {
+  border: none;
+  padding: 12px 22px;
+  font-size: 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.submit-btn {
+  background-color: #f4b942;
+  color: white;
+}
+
+.like-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.submit-btn:hover,
+.like-btn:hover {
+  opacity: 0.9;
+}
+
+.existing-comments h4 {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.existing-comments ul {
+  padding-left: 24px;
+}
+
+.existing-comments li {
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #111827;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  margin-top: auto;
+}
+/* LIGHT MODE (default) */
+body.light {
+  background-color: #ffffff;
+  color: #111827;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* DARK MODE CARD */
+body.dark .post-wrapper {
+  background-color: #1f2937;
+  box-shadow: none;
+}
+
+/* DARK MODE HEADER */
+body.dark .header {
+  background: linear-gradient(90deg, #1f2937, #111827);
+}
+
+/* DARK MODE INPUTS */
+body.dark textarea,
+body.dark input {
+  background-color: #374151;
+  color: white;
+  border: 1px solid #6b7280;
+}
+
+/* DARK MODE BUTTONS */
+body.dark .submit-btn {
+  background-color: #f59e0b;
+}
+
+body.dark .theme-btn {
+  background-color: #374151;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
